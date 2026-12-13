@@ -1,0 +1,22 @@
+Terms of Service for yudha uploader
+Effective Date: December 13, 2026
+1. Acceptance of Terms
+By accessing or using yudha uploader ("the Application"), you agree to be bound by these Terms of Service. If you do not agree to these terms, do not use the Application.
+2. Description of Service
+yudha uploader is an automation tool designed to help users upload videos and manage video metadata on their YouTube channels using the YouTube Data API.
+3. User Responsibilities and YouTube Terms
+By using this Application to upload content to YouTube, you agree to comply with:
+• The YouTube Terms of Service.
+• The Google Privacy Policy.
+• All applicable copyright, intellectual property, and local laws.
+You are solely responsible for the videos, titles, descriptions, and other content you upload through the Application.
+4. Account Security
+You are responsible for maintaining the security of your Google account and any local configuration files or tokens used by the Application.
+5. Disclaimer of Warranties
+The Application is provided on an "as is" and "as available" basis without warranties of any kind, either express or implied. We do not guarantee that the Application will be uninterrupted, error-free, or compatible with all future updates to the YouTube API.
+6. Limitation of Liability
+To the fullest extent permitted by law, yudha uploader and its creator shall not be liable for any indirect, incidental, special, or consequential damages, including loss of data, failed uploads, or YouTube account restrictions resulting from your use of the Application.
+7. Changes to Terms
+We reserve the right to update these Terms of Service at any time. Continued use of the Application after changes are posted constitutes your acceptance of the revised terms.
+8. Contact Information
+For questions regarding these Terms of Service, please contact: [Insert Your Email Address]
